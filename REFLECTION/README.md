@@ -1,1 +1,1 @@
-
+This course strengthened my interest in AI governance, automation, and business strategy. Moving forward, I hope to apply these skills to help organizations implement AI responsibly while improving operational efficiency and delivering meaningful business value.
