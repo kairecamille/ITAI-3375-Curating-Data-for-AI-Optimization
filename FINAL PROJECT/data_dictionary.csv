@@ -1,0 +1,22 @@
+field,definition
+record_id,Unique session and size identifier
+session_id,Benchmark process identifier
+source_file,Original CSV filename in raw_data
+source_line,Physical CSV line including header
+source_sha256,SHA-256 checksum of source file
+input_type,Synthetic float64 matrix inputs
+seed,Base random seed; actual seed is base plus size
+size,Square matrix dimension
+repeats,Timed multiplications per size
+warmups,Untimed multiplications per size
+median_seconds,Median elapsed seconds
+mean_seconds,Mean elapsed seconds
+min_seconds,Minimum elapsed seconds
+max_seconds,Maximum elapsed seconds
+median_gflops,Median estimated billions of operations per second
+mean_gflops,Mean estimated billions of operations per second
+generated_at_utc,UTC timestamp when session output was generated
+python_version,Python version
+numpy_version,NumPy version
+platform,Operating system and architecture
+blas_thread_environment,Requested numerical library thread environment settings
